@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Servicios — Modus Digital</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a href="index.html" class="brand">
+      <span class="name">MODUS DIGITAL</span>
+      <span class="tag mono">MÉTODO · IMAGEN · CRECIMIENTO</span>
+    </a>
+    <nav class="links">
+      <a href="metodo.html">Método</a>
+      <a href="servicios.html" class="active">Servicios</a>
+      <a href="enfoque.html">Enfoque</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="contacto.html" class="btn btn-primary">Pedí tu diagnóstico</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Inicio</a><span>/</span><span>Servicios</span></div>
+    <span class="mono label">LO QUE HACEMOS</span>
+    <h1>Seis niveles de servicio. Elegís según lo que tu negocio necesita.</h1>
+    <p class="lead">No vendemos paquetes cerrados. Después del diagnóstico, armamos una combinación de estos servicios pensada específicamente para tu caso.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="service-grid" style="border:1px solid var(--line);">
+
+      <div class="service-card reveal">
+        <span class="lvl mono">NIVEL 1</span>
+        <h3>Imagen y redes</h3>
+        <p>La base de todo: que tu negocio se vea como lo que realmente es.</p>
+        <ul>
+          <li>Diseño o rediseño de logo e identidad de marca</li>
+          <li>Orden y optimización de perfil (bio, destacadas, feed)</li>
+          <li>Set de plantillas de contenido reutilizables</li>
+          <li>Calendario editorial mensual</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="lvl mono">NIVEL 2</span>
+        <h3>Google y reputación local</h3>
+        <p>Que te encuentren, y que lo que encuentren genere confianza.</p>
+        <ul>
+          <li>Alta u optimización de Google Business Profile</li>
+          <li>Carga de fotos, horarios y categoría correcta</li>
+          <li>Estrategia para conseguir y responder reseñas</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="lvl mono">NIVEL 3</span>
+        <h3>Dominio y hosting</h3>
+        <p>La base técnica para que tu presencia digital sea realmente tuya.</p>
+        <ul>
+          <li>Compra y conexión de dominio propio</li>
+          <li>Configuración de mail profesional</li>
+          <li>Elección de hosting según el tipo de sitio</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="lvl mono">NIVEL 4</span>
+        <h3>Web y tienda online</h3>
+        <p>De una landing simple a una tienda online completa.</p>
+        <ul>
+          <li>Landing page o sitio institucional</li>
+          <li>Tienda online con carga de productos y medios de pago</li>
+          <li>Optimización básica de velocidad y SEO local</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="lvl mono">NIVEL 5</span>
+        <h3>Automatización y atención</h3>
+        <p>Para que tu negocio responda rápido, incluso cuando vos no estás.</p>
+        <ul>
+          <li>WhatsApp Business con catálogo y mensajes automáticos</li>
+          <li>Chatbot para consultas frecuentes</li>
+          <li>Agendamiento automático de turnos o citas</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <span class="lvl mono">NIVEL 6</span>
+        <h3>Procesos internos y CRM</h3>
+        <p>Orden puertas adentro, para sostener el crecimiento.</p>
+        <ul>
+          <li>Organización de pedidos, turnos o consultas</li>
+          <li>CRM liviano para seguimiento de clientes</li>
+          <li>Métricas básicas: qué medir y por qué</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="problem">
+  <div class="wrap" style="text-align:left;">
+    <div class="section-head reveal" style="margin-bottom:24px;">
+      <span class="mono label">PRECIOS</span>
+      <h2>No publicamos una lista de precios fija.</h2>
+      <p>Cada negocio necesita una combinación distinta de estos servicios. Por eso, el presupuesto se arma después del diagnóstico, a medida de lo que tu negocio realmente necesita — nunca antes.</p>
+    </div>
+    <a href="contacto.html" class="btn btn-primary">Pedí tu diagnóstico</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-brand"><div class="name">MODUS DIGITAL</div><div class="tag">Córdoba, Argentina</div></div>
+    <div class="foot-links">
+      <a href="metodo.html">Método</a><a href="servicios.html">Servicios</a><a href="enfoque.html">Enfoque</a><a href="contacto.html">Contacto</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.15});
+  revealEls.forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
